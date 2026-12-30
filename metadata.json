@@ -1,0 +1,6 @@
+{
+  "name": "LK21 Android TV",
+  "description": "Aplikasi Android TV berbasis WebView layar penuh dengan navigasi remote control dan pemutaran video HTML5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

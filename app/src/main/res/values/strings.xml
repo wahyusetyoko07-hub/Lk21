@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">LK21 Android TV</string>
+    <string name="brand_title">LK21</string>
+    <string name="brand_subtitle">ANDROID TV</string>
+    <string name="source_url">https://tv14.lk21official.cc/</string>
+    <string name="source_host">tv14.lk21official.cc</string>
+
+    <!-- Navigation menu -->
+    <string name="menu_home">Beranda</string>
+    <string name="menu_reload">Muat Ulang</string>
+    <string name="menu_back">Kembali</string>
+    <string name="menu_website_home">Beranda Website</string>
+    <string name="menu_settings">Pengaturan</string>
+    <string name="menu_app_info">Informasi Aplikasi</string>
+    <string name="menu_exit">Keluar</string>
+    <string name="menu_open_label">Menu TV</string>
+    <string name="menu_close_label">Tutup Menu</string>
+
+    <!-- Home hub -->
+    <string name="home_badge">HIBURAN LAYAR LEBAR</string>
+    <string name="home_headline">Nonton Nyaman dari Sofa Anda</string>
+    <string name="home_description">Antarmuka Android TV layar penuh 16:9 dengan dukungan penuh remote control D-Pad, tombol media, dan keamanan HTTPS tervalidasi.</string>
+    <string name="action_watch_now">Buka Website</string>
+    <string name="action_continue_web">Lanjutkan Halaman</string>
+    <string name="status_online">Terhubung • HTTPS Aman</string>
+    <string name="status_offline">Offline • Tidak Ada Internet</string>
+    <string name="quick_remote_title">Kontrol Remote</string>
+    <string name="quick_remote_desc">D-Pad, OK, Menu, Play/Pause, RW/FF</string>
+    <string name="quick_settings_title">Pengaturan</string>
+    <string name="quick_settings_desc">Kualitas koneksi, cache &amp; layar penuh</string>
+    <string name="quick_info_title">Info &amp; Keamanan</string>
+    <string name="quick_info_desc">Versi aplikasi &amp; proteksi SSL</string>
+
+    <!-- Errors -->
+    <string name="error_offline_title">Koneksi Internet Terputus</string>
+    <string name="error_offline_desc">Periksa sambungan Wi-Fi atau kabel LAN pada Android TV Anda lalu tekan Muat Ulang.</string>
+    <string name="error_load_title">Gagal Memuat Halaman</string>
+    <string name="error_ssl_title">Sertifikat Keamanan Tidak Valid</string>
+    <string name="error_ssl_desc">Demi keamanan Anda, aplikasi menolak memuat halaman dengan sertifikat SSL yang tidak terpercaya.</string>
+    <string name="error_blocked_domain">Akses ke tautan di luar domain yang diizinkan diblokir demi keamanan.</string>
+    <string name="action_retry">Muat Ulang</string>
+    <string name="action_go_home">Kembali ke Beranda</string>
+    <string name="action_open_menu">Buka Menu</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan Aplikasi</string>
+    <string name="settings_subtitle">Sesuaikan performa WebView, tampilan TV, dan keamanan sesi Anda.</string>
+    <string name="settings_quality_title">Kualitas Koneksi</string>
+    <string name="settings_quality_desc">Sesuaikan pemuatan halaman sesuai kecepatan internet dan kemampuan situs sumber.</string>
+    <string name="quality_auto">Otomatis</string>
+    <string name="quality_data_saver">Hemat Data</string>
+    <string name="quality_high">Tinggi (HD)</string>
+    <string name="settings_cache_title">Mode Cache</string>
+    <string name="settings_cache_desc">Atur bagaimana halaman disimpan sementara untuk mempercepat pemuatan.</string>
+    <string name="cache_default">Normal</string>
+    <string name="cache_prefer">Utamakan Cache</string>
+    <string name="cache_none">Tanpa Cache</string>
+    <string name="settings_fullscreen_title">Mode Layar Penuh (Immersive)</string>
+    <string name="settings_fullscreen_desc">Sembunyikan bilah sistem Android untuk tampilan televisi 16:9 penuh.</string>
+    <string name="settings_auto_open_title">Langsung Buka Website</string>
+    <string name="settings_auto_open_desc">Saat aplikasi dibuka, langsung arahkan ke website sumber.</string>
+    <string name="settings_clear_session_title">Hapus Data Sesi</string>
+    <string name="settings_clear_session_desc">Hapus cookies, penyimpanan situs, cache, dan riwayat navigasi WebView.</string>
+    <string name="settings_clear_session_button">Hapus Sekarang</string>
+    <string name="settings_clear_session_done">Data sesi dan cache berhasil dibersihkan.</string>
+    <string name="settings_version_title">Versi Aplikasi</string>
+
+    <!-- Info -->
+    <string name="info_title">Informasi Aplikasi</string>
+    <string name="info_subtitle">Detail teknis, keamanan jaringan, dan panduan tombol remote Android TV.</string>
+    <string name="info_security_title">Proteksi Keamanan Aktif</string>
+    <string name="info_security_body">HTTPS wajib tanpa melewati validasi SSL, navigasi dibatasi pada domain resmi sumber, skema URL berbahaya diblokir, akses file lokal dinonaktifkan, dan debugging WebView nonaktif pada versi rilis.</string>
+    <string name="info_remote_title">Panduan Tombol Remote TV</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_exit_title">Keluar dari Aplikasi?</string>
+    <string name="dialog_exit_desc">Sesi penjelajahan Anda akan disimpan dengan aman sebelum aplikasi ditutup.</string>
+    <string name="dialog_exit_confirm">Keluar</string>
+    <string name="dialog_clear_title">Hapus Semua Data Sesi?</string>
+    <string name="dialog_clear_desc">Cookies, cache, penyimpanan lokal website, dan riwayat akan dihapus permanen dari perangkat.</string>
+    <string name="dialog_clear_confirm">Hapus</string>
+    <string name="dialog_cancel">Batal</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">Logo LK21 Android TV</string>
+    <string name="cd_hero_backdrop">Latar teater gelap</string>
+    <string name="cd_webview_loading">Memuat halaman website</string>
+    <string name="cd_exit_fullscreen">Keluar dari layar penuh</string>
+    <string name="cd_play_pause">Putar atau jeda video</string>
+    <string name="cd_rewind">Mundur 10 detik</string>
+    <string name="cd_fast_forward">Maju 10 detik</string>
+    <string name="cd_volume_up">Perbesar volume</string>
+    <string name="cd_volume_down">Perkecil volume</string>
+    <string name="video_osd_playing">Memutar</string>
+    <string name="video_osd_paused">Dijeda</string>
+    <string name="video_osd_rewind">Mundur -10 dtk</string>
+    <string name="video_osd_forward">Maju +10 dtk</string>
+    <string name="video_osd_no_video">Tidak ada video HTML5 aktif</string>
+</resources>
